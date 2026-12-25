@@ -1,0 +1,3 @@
+export const CHON_GHE = 'BOOKING_TICKET/CHON_GHE';
+export const HUY_GHE = 'BOOKING_TICKET/HUY_GHE';
+export const DAT_VE = 'BOOKING_TICKET/DAT_VE';

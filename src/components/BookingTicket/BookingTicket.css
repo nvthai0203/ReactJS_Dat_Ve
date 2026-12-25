@@ -1,0 +1,203 @@
+/* Dựa trên BaiTapBookingTicket.css của đề bài, giữ nguyên tên class và màu. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.bookingMovie {
+  min-height: 100vh;
+  font-family: 'Baloo 2', system-ui, sans-serif;
+  font-weight: 700;
+  color: #fff;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+    url('../../assets/bgmovie.jpg') center / cover fixed;
+}
+
+.bookingMovie button {
+  font: inherit;
+}
+
+.bookingMovie button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+.bookingMovie__content {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(300px, 1fr);
+  gap: 48px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* ----- Sơ đồ ghế ----- */
+.soDoGhe {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.tieuDe {
+  margin: 0;
+  color: orange;
+  font-size: clamp(22px, 3.5vw, 36px);
+  line-height: 1.3;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.screenLabel {
+  margin: 4px 0;
+  text-align: center;
+}
+
+.screen {
+  height: 0;
+  margin-bottom: 28px;
+  border-bottom: 36px solid rgb(255, 159, 95);
+  border-left: 36px solid transparent;
+  border-right: 36px solid transparent;
+  filter: drop-shadow(4px 20px 16px rgba(255, 255, 255, 0.5));
+}
+
+.hangGhe {
+  display: grid;
+  grid-template-columns: 1.2em repeat(12, minmax(0, 1fr));
+  align-items: center;
+  justify-items: center;
+  gap: clamp(3px, 1vw, 12px);
+  margin-bottom: clamp(4px, 1vw, 10px);
+  font-size: clamp(14px, 2.4vw, 24px);
+}
+
+.rowNumber,
+.firstChar {
+  color: yellow;
+  line-height: 1.2;
+}
+
+.ghe {
+  width: 100%;
+  max-width: 45px;
+  height: 35px;
+  padding: 0;
+  border: 3px solid orange;
+  border-radius: 5px;
+  background: #f0f0f0;
+  color: #000;
+  cursor: pointer;
+}
+
+.bookingMovie .hangGhe .ghe {
+  font-size: clamp(11px, 1.5vw, 14px);
+  line-height: 1;
+}
+
+.gheDuocChon {
+  background: orange;
+  cursor: no-drop;
+}
+
+.gheDangChon {
+  border-color: rgb(109, 238, 109);
+  background: rgb(109, 238, 109);
+}
+
+/* ----- Thông tin đặt ghế ----- */
+.thongTin__tieuDe {
+  margin: 0 0 16px;
+  font-size: 26px;
+  line-height: 1.3;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.chuThich {
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.chuThich li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.chuThich .ghe {
+  width: 32px;
+  height: 28px;
+  cursor: default;
+}
+
+.bangGhe {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.bangGhe th,
+.bangGhe td {
+  padding: 8px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  text-align: left;
+}
+
+.bangGhe__ghe,
+.tongTien {
+  color: orange;
+}
+
+.bangGhe__trong {
+  color: #ccc;
+}
+
+.nutHuy {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  border-radius: 5px;
+  background: #d32f2f;
+  color: #fff;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.bookingMovie .nutDatVe {
+  width: 100%;
+  margin-top: 16px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background: orange;
+  color: #000;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.nutDatVe:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.thongBao {
+  min-height: 1.6em;
+  color: rgb(109, 238, 109);
+}
+
+@media (max-width: 900px) {
+  .bookingMovie__content {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 16px;
+  }
+}
